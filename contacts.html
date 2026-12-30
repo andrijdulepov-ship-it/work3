@@ -8,6 +8,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/main.css">
 </head>
 <body>
     <header class="header">
@@ -17,6 +18,7 @@
                     <a href="./index.html" class="wrapper__logo-link">
                         <img src="./image/logo.png" alt="Логотип сайту" width="64" height="64" class="wrapper__logo-pic">
                     </a>
+                    <span class="header__title">Матфак очима студента</span>
                 </div>
                 <nav class="header__nav">
                     <ul class="header__list-menu">
@@ -28,15 +30,20 @@
                         </li>
                         <li class="header__item">
                             <a href="./education.html" class="header__link">Навчання</a>
+                            <ul class="header__submenu">
+                                <li><a href="./education.html#schedule">Розклад</a></li>
+                                <li><a href="./education.html#subjects">Дисципліни</a></li>
+                            </ul>
                         </li>
                         <li class="header__item">
-                            <a href="./contacts.html" class="header__link">Контакти</a>
+                            <a href="./contacts.html" class="header__link header__link--active">Контакти</a>
                         </li>
                     </ul>
                 </nav>
             </div>
         </div>
     </header>
+
     <footer class="footer">
         <div class="wrapper">
             <p>&copy; 2026 Дулєпов Андрій, група 6.E7.25. Навчальний проєкт, не є офіційним сайтом ЗНУ.</p>
