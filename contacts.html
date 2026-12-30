@@ -43,7 +43,43 @@
             </div>
         </div>
     </header>
-
+    <main class="main">
+        <div class="wrapper">
+            <h1>Зворотний зв’язок</h1>
+            <form class="form" action="#" method="get" autocomplete="on">
+                <fieldset>
+                    <legend>Про вас</legend>
+                    <label for="name">Ім’я</label>
+                    <input type="text" id="name" name="name" placeholder="Ваше ім’я" minlength="2" required>
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="name@example.com" required>
+                    <label for="phone">Телефон</label>
+                    <input type="tel" id="phone" name="phone" placeholder="+380XXXXXXXXX" pattern="\+380[0-9]{9}">
+                    <label for="role">Хто ви</label>
+                    <select id="role" name="role">
+                        <option value="student">Студент</option>
+                        <option value="applicant">Вступник</option>
+                        <option value="teacher">Викладач</option>
+                        <option value="other">Інше</option>
+                    </select>
+                </fieldset>
+                <fieldset>
+                    <legend>Повідомлення</legend>
+                    <p class="form__row">
+                        <label><input type="radio" name="topic" value="study" checked> Про навчання</label>
+                        <label><input type="radio" name="topic" value="site"> Про сайт</label>
+                    </p>
+                    <label for="message">Текст</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Ваше повідомлення" maxlength="500" required></textarea>
+                    <label class="form__row"><input type="checkbox" name="agree" required> Погоджуюся на обробку введених даних</label>
+                </fieldset>
+                <div class="form__buttons">
+                    <button type="submit">Надіслати</button>
+                    <button type="reset" class="button--ghost">Очистити</button>
+                </div>
+            </form>
+        </div>
+    </main>
     <footer class="footer">
         <div class="wrapper">
             <p>&copy; 2026 Дулєпов Андрій, група 6.E7.25. Навчальний проєкт, не є офіційним сайтом ЗНУ.</p>
